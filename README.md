@@ -27,6 +27,7 @@ ZOA Cafe is a local cafe business website. It showcases the cafe, its menu, phot
 ```text
 ZOA_Cafe/
 ├── assets/              # Images and videos
+├── screenshots/       # Page screenshots
 ├── src/
 │   ├── input.css        # Tailwind CSS source
 │   └── output.css       # Generated stylesheet used by the pages
@@ -64,7 +65,23 @@ ZOA_Cafe/
 
 ## Screenshots
 
-- Home: _Add the Home page screenshot here._
-- Menu: _Add the Menu page screenshot here._
-- Gallery: _Add the Gallery page screenshot here._
-- Contact: _Add the Contact page screenshot here._
+### Home
+- **Mobile** ![Home - Mobile](screenshots/zoa-cafe-home-page-375px-screenshot.png)
+- **Tablet** ![Home - Tablet](screenshots/zoa-cafe-home-page-768px-screenshot.png)
+- **Desktop** ![Home - Desktop](screenshots/zoa-cafe-home-page-1280px-screenshot.png)
+- **Large Desktop** ![Home - Large Desktop](screenshots/zoa-cafe-home-page-1440px-screenshot.png)
+### Menu
+- **Mobile** ![Menu - Mobile](screenshots/zoa-cafe-menu-page-375px-screenshot.png)
+- **Tablet** ![Menu - Tablet](screenshots/zoa-cafe-menu-page-768px-screenshot.png)
+- **Desktop** ![Menu - Desktop](screenshots/zoa-cafe-menu-page-1280px-screenshot.png)
+- **Large Desktop** ![Menu - Large Desktop](screenshots/zoa-cafe-menu-page-1440px-screenshot.png)
+### Gallery
+- **Mobile** ![Gallery - Mobile](screenshots/zoa-cafe-gallery-page-375px-screenshot.png)
+- **Tablet** ![Gallery - Tablet](screenshots/zoa-cafe-gallery-page-768px-screenshot.png)
+- **Desktop** ![Gallery - Desktop](screenshots/zoa-cafe-gallery-page-1280px-screenshot.png)
+- **Large Desktop** ![Gallery - Large Desktop](screenshots/zoa-cafe-gallery-page-1440px-screenshot.png)
+### Contact
+- **Mobile** ![Contact - Mobile](screenshots/zoa-cafe-contact-page-375px-screenshot.png)
+- **Tablet** ![Contact - Tablet](screenshots/zoa-cafe-contact-page-768px-screenshot.png)
+- **Desktop** ![Contact - Desktop](screenshots/zoa-cafe-contact-page-1280px-screenshot.png)
+- **Large Desktop** ![Contact - Large Desktop](screenshots/zoa-cafe-contact-page-1440px-screenshot.png)
