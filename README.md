@@ -65,23 +65,102 @@ ZOA_Cafe/
 
 ## Screenshots
 
-### Home
-- **Mobile** ![Home - Mobile](screenshots/zoa-cafe-home-page-375px-screenshot.png)
-- **Tablet** ![Home - Tablet](screenshots/zoa-cafe-home-page-768px-screenshot.png)
-- **Desktop** ![Home - Desktop](screenshots/zoa-cafe-home-page-1280px-screenshot.png)
-- **Large Desktop** ![Home - Large Desktop](screenshots/zoa-cafe-home-page-1440px-screenshot.png)
-### Menu
-- **Mobile** ![Menu - Mobile](screenshots/zoa-cafe-menu-page-375px-screenshot.png)
-- **Tablet** ![Menu - Tablet](screenshots/zoa-cafe-menu-page-768px-screenshot.png)
-- **Desktop** ![Menu - Desktop](screenshots/zoa-cafe-menu-page-1280px-screenshot.png)
-- **Large Desktop** ![Menu - Large Desktop](screenshots/zoa-cafe-menu-page-1440px-screenshot.png)
-### Gallery
-- **Mobile** ![Gallery - Mobile](screenshots/zoa-cafe-gallery-page-375px-screenshot.png)
-- **Tablet** ![Gallery - Tablet](screenshots/zoa-cafe-gallery-page-768px-screenshot.png)
-- **Desktop** ![Gallery - Desktop](screenshots/zoa-cafe-gallery-page-1280px-screenshot.png)
-- **Large Desktop** ![Gallery - Large Desktop](screenshots/zoa-cafe-gallery-page-1440px-screenshot.png)
-### Contact
-- **Mobile** ![Contact - Mobile](screenshots/zoa-cafe-contact-page-375px-screenshot.png)
-- **Tablet** ![Contact - Tablet](screenshots/zoa-cafe-contact-page-768px-screenshot.png)
-- **Desktop** ![Contact - Desktop](screenshots/zoa-cafe-contact-page-1280px-screenshot.png)
-- **Large Desktop** ![Contact - Large Desktop](screenshots/zoa-cafe-contact-page-1440px-screenshot.png)
+<h3 align="center">Mobile</h3>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Home Page</strong></p>
+      <img src="screenshots/zoa-cafe-home-page-375px-screenshot.png" alt="Home Page - Mobile screenshot" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Menu Page</strong></p>
+      <img src="screenshots/zoa-cafe-menu-page-375px-screenshot.png" alt="Menu Page - Mobile screenshot" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Gallery Page</strong></p>
+      <img src="screenshots/zoa-cafe-gallery-page-375px-screenshot.png" alt="Gallery Page - Mobile screenshot" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Contact Page</strong></p>
+      <img src="screenshots/zoa-cafe-contact-page-375px-screenshot.png" alt="Contact Page - Mobile screenshot" width="100%">
+    </td>
+  </tr>
+</table>
+
+<h3 align="center">Tablet</h3>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Home Page</strong></p>
+      <img src="screenshots/zoa-cafe-home-page-768px-screenshot.png" alt="Home Page - Tablet screenshot" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Menu Page</strong></p>
+      <img src="screenshots/zoa-cafe-menu-page-768px-screenshot.png" alt="Menu Page - Tablet screenshot" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Gallery Page</strong></p>
+      <img src="screenshots/zoa-cafe-gallery-page-768px-screenshot.png" alt="Gallery Page - Tablet screenshot" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Contact Page</strong></p>
+      <img src="screenshots/zoa-cafe-contact-page-768px-screenshot.png" alt="Contact Page - Tablet screenshot" width="100%">
+    </td>
+  </tr>
+</table>
+
+<h3 align="center">Desktop</h3>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Home Page</strong></p>
+      <img src="screenshots/zoa-cafe-home-page-1280px-screenshot.png" alt="Home Page - Desktop screenshot" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Menu Page</strong></p>
+      <img src="screenshots/zoa-cafe-menu-page-1280px-screenshot.png" alt="Menu Page - Desktop screenshot" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Gallery Page</strong></p>
+      <img src="screenshots/zoa-cafe-gallery-page-1280px-screenshot.png" alt="Gallery Page - Desktop screenshot" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Contact Page</strong></p>
+      <img src="screenshots/zoa-cafe-contact-page-1280px-screenshot.png" alt="Contact Page - Desktop screenshot" width="100%">
+    </td>
+  </tr>
+</table>
+
+<h3 align="center">Large Desktop</h3>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Home Page</strong></p>
+      <img src="screenshots/zoa-cafe-home-page-1440px-screenshot.png" alt="Home Page - Large Desktop screenshot" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Menu Page</strong></p>
+      <img src="screenshots/zoa-cafe-menu-page-1440px-screenshot.png" alt="Menu Page - Large Desktop screenshot" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Gallery Page</strong></p>
+      <img src="screenshots/zoa-cafe-gallery-page-1440px-screenshot.png" alt="Gallery Page - Large Desktop screenshot" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><strong>Contact Page</strong></p>
+      <img src="screenshots/zoa-cafe-contact-page-1440px-screenshot.png" alt="Contact Page - Large Desktop screenshot" width="100%">
+    </td>
+  </tr>
+</table>
