@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+/* Website Colors and Fonts Start */
 @theme {
     --color-charcoal: #0c0b0a;
     --color-surface: #171512;
@@ -13,7 +14,9 @@
     --font-heading: "Cormorant Garamond", serif;
     --font-body: "DM Sans", sans-serif;
 }
+/* Website Colors and Fonts End */
 
+/* Buttons and Links Animation Start */
 @keyframes move-up-down-animation {
     0%, 100% {
         transform: translateY(0);
@@ -27,7 +30,9 @@
 .move-up-down {
     animation: move-up-down-animation 4s ease-in-out infinite;
 }
+/* Buttons and Links Animation End */
 
+/* Hero Section Animation Start */
 @keyframes hero-enter {
     from {
         opacity: 0;
@@ -43,7 +48,9 @@
 .hero-enter {
     animation: hero-enter 850ms ease-out forwards;
 }
+/* Hero Section Animation End */
 
+/* Arrow Animation Start */
 @keyframes arrow-move-right-animation {
     0%, 100% {
         transform: translateX(0);
@@ -58,3 +65,4 @@
     display: inline-block;
     animation: arrow-move-right-animation 1.6s ease-in-out infinite;
 }
+/* Arrow Animation End */
