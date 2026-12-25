@@ -13,6 +13,13 @@ ZOA Cafe is a local cafe business website. It showcases the cafe, its menu, phot
 - **Gallery (`gallery.html`)** - Cafe photos and videos.
 - **Contact (`contact.html`)** - Contact form, cafe address, location, and business hours.
 
+## Key Features
+
+- Responsive design for mobile, tablet, and desktop screens.
+- Mobile navigation menu built using HTML `<details>` and `<summary>` elements without JavaScript.
+- Interactive hover effects and smooth animations.
+- Floating WhatsApp and Instagram social media icons.
+
 ## Technologies Used
 
 - HTML5
@@ -20,7 +27,6 @@ ZOA Cafe is a local cafe business website. It showcases the cafe, its menu, phot
 - Tailwind CSS v4.3.5
 - Google Fonts - Cormorant Garamond and DM Sans
 - Font Awesome 6.7.2 - Icons
-- JavaScript - Not used
 
 ## Project Structure
 
