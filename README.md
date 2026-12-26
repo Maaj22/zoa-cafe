@@ -69,6 +69,11 @@ ZOA_Cafe/
 
 [ZOA Cafe](https://zoa-cafe.vercel.app)
 
+## Connect With Me
+
+- LinkedIn: [Maaj](https://www.linkedin.com/in/maaj-2a85092a2/)
+- GitHub: [Maaj22](https://github.com/Maaj22)
+
 ## Screenshots
 
 <h3 align="center">Mobile</h3>
